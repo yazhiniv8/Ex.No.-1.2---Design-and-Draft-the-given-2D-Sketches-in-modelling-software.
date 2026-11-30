@@ -36,7 +36,8 @@
  ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
 
  ## OUTPUT
- ![Uploading Technical CAD Drawing — EX 1.2.png…]()
+ <img width="1308" height="910" alt="image" src="https://github.com/user-attachments/assets/261f9dfd-9d42-4119-aae9-da93516ede57" />
+
 
  
  ## RESULT
