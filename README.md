@@ -33,7 +33,10 @@
  
  
  ## SKETCH
- ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
+ <img width="952" height="792" alt="Screenshot 2026-12-04 110607" src="https://github.com/user-attachments/assets/d5a3d9da-23e9-4069-b171-bae140becd38" />
+
+<img width="805" height="717" alt="Screenshot 2026-12-04 110742" src="https://github.com/user-attachments/assets/d00717fe-febc-4bf5-9ef0-5af1c0b907e6" />
+<img width="802" height="708" alt="Screenshot 2026-12-04 110806" src="https://github.com/user-attachments/assets/7deb72f2-0ab7-46a1-b635-641eb9ba4e62" />
 
  ## OUTPUT
  <img width="935" height="642" alt="image" src="https://github.com/user-attachments/assets/b43c7dbc-5e70-42b4-a6df-e685f78f0142" />
